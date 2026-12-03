@@ -1,0 +1,3 @@
+# Keep build tooling out of the mod's language statistics.
+build-installed.ps1 -linguist-detectable
+*.gradle -linguist-detectable
