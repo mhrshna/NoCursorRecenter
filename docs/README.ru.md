@@ -1,4 +1,6 @@
 <p align="center">
+
+[Скачать на CurseForge](https://www.curseforge.com/minecraft/mc-mods/no-cursor-recenter)
   <img src="../src/main/resources/assets/pausecursorfix/icon.png" width="128" height="128" alt="No Cursor Recenter">
 </p>
 
