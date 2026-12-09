@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img alt="Minecraft 26.3" src="https://img.shields.io/badge/Minecraft-26.3-477a40">
+  <img alt="Minecraft 26.4" src="https://img.shields.io/badge/Minecraft-26.4-477a40">
   <img alt="Fabric" src="https://img.shields.io/badge/Loader-Fabric-c5b495">
   <img alt="Java 25" src="https://img.shields.io/badge/Java-25-785789">
 </p>
@@ -31,7 +31,7 @@ No Cursor Recenter убирает принудительное перемеще�
 
 ## Установка
 
-1. Нужны **Minecraft Java 26.3**, **Java 25** и **Fabric Loader 0.19.5 или новее**.
+1. Нужны **Minecraft Java 26.4**, **Java 25** и **Fabric Loader 0.20.1 или новее**.
 2. Скачай основной JAR из [Releases](https://github.com/mhrshna/NoCursorRecenter/releases/latest).
 3. Помести его в папку `mods` своего профиля Minecraft, замени старую версию и перезапусти игру.
 
